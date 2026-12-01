@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Exciting Expeditions</title>
+  <meta name="description" content="Get in touch with Exciting Expeditions for whitewater rafting inquiries, trip reservations, location details, and customer support.">
+  <meta name="author" content="Abednego Ronalvic Baye Jr">
+  <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+  <header>
+    <img src="images/z-wwr-oars.png" alt="Exciting Expeditions Logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="trips.html">Trips</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="contact-header">
+      <h1>Exciting Expeditions</h1>
+      <p>123 River Rapids Way, Whitewater, ID 83672</p>
+      <p>Phone: +1 (208) 555-0194 | Email: info@excitingexpeditions.com</p>
+    </div>
+
+    <section class="contact-grid">
+      <!-- Embedded Google Map (inline style="border:0" removed per instructions) -->
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2889.6!2d-116.1!3d44.1!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDTCsDA2JzAwLjAiTiAxMTbCsDA2JzAwLjAiVw!5e0!3m2!1sen!2sus!4v1700000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Exciting Expeditions Location Map">
+        </iframe>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="fullname">Name</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Abednego Ronalvic Baye Jr" required>
+        </div>
+
+        <div class="form-group">
+          <label for="useremail">Email</label>
+          <input type="email" id="useremail" name="useremail" placeholder="abednegobaye1999.com" required>
+        </div>
+
+        <fieldset class="form-group radio-group">
+          <legend>Message Purpose</legend>
+          <label for="purpose-general">
+            <input type="radio" id="purpose-general" name="purpose" value="General Inquiry" required>
+            General Inquiry
+          </label>
+          <label for="purpose-reservation">
+            <input type="radio" id="purpose-reservation" name="purpose" value="Reservation Question">
+            Reservation Question
+          </label>
+          <label for="purpose-website">
+            <input type="radio" id="purpose-website" name="purpose" value="Website Suggestion">
+            Website Suggestion
+          </label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Type your message here..." required></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label for="newsletter">
+            <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+            Please subscribe me to the monthly newsletter
+          </label>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Employee Profiles Section -->
+    <section class="employees">
+      <h2>We Are Here to Serve You</h2>
+      <div class="employee-profiles">
+        <figure>
+          <img src="images/abednego-baye.png" alt="Abednego Baye - Lead River Guide">
+          <figcaption>Sarah Jenkins — Lead River Guide</figcaption>
+        </figure>
+        <figure>
+          <img src="images/darlington-taye.jpg" alt="Darlington Taye - Safety & Operations Director">
+          <figcaption>Marcus Vance — Safety &amp; Operations Director</figcaption>
+        </figure>
+        <figure>
+          <img src="images/princess-gaye.jpg" alt="Princess Gaye - Guest Reservations Manager">
+          <figcaption>Elena Rostova — Guest Reservations Manager</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>©2026 💦 Exciting Expeditions 💦 Abednego Ronalvic Baye Jr</p>
+    <nav class="socialmedia">
+      <a href="https://facebook.com">
+        <img src="images/facebook.svg" alt="Facebook Icon" width="40" height="40">
+      </a>
+      <a href="https://linkedin.com">
+        <img src="images/linkedin.svg" alt="LinkedIn Icon" width="40" height="40">
+      </a>
+      <a href="https://whatsapp.com">
+        <img src="images/whatsapp.svg" alt="WhatsApp Icon" width="40" height="40">
+      </a>
+    </nav>
+  </footer>
+</body>
+
+</html>
