@@ -76,7 +76,7 @@ p {
   line-height: 1.6;
 }
 
-/* About Page Hero (Kept intact for about.html) */
+/* About Page Hero */
 .hero {
   position: relative;
 }
@@ -424,6 +424,10 @@ footer {
   header nav ul {
     justify-content: center;
     flex-wrap: wrap;
+  }
+
+  .hero-msg h1 {
+    font-size: 2rem;
   }
 
   .home-grid,
